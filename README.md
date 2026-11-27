@@ -34,7 +34,4 @@ front-end intern and, since July 2023, as a front-end developer.
   <a href="https://www.instagram.com/luizz_edduardoo_/">
     <img src="https://img.shields.io/badge/Instagram-DF0174?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://luizeduardodev.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio" />
-  </a>
 </p>
